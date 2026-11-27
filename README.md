@@ -1,0 +1,1 @@
+# wegziscoolz.github.io
